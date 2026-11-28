@@ -69,16 +69,20 @@ The client is a cross-platform application built with C# and Avalonia UI:
 ## Getting Started
 
 ### Server
-Navigate to the `server/` directory and compile the server using text:
+Navigate to the `server/` directory and build the server:
 ```bash
 cd server
 make
+cd build
 ./server
 ```
+The server reads `server.config` (port, room and client limits) from the working directory.
 (Note: Designed for Linux/Unix environments or WSL on Windows)
 
 ### Client
-The Avalonia client can be built and run on any supported platform:
+Pre-built clients for Windows and Linux are on the [Releases page](https://github.com/tomasklepac/Tic-tac-toe/releases/latest) (requires the [.NET 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)).
+
+To build and run from source on any supported platform:
 ```bash
 cd client
 dotnet run
