@@ -17,3 +17,6 @@ server/utils.o
 server/config.o
 server/server.exe
 *.o
+server/build/server
+publish/
+publish-linux/
